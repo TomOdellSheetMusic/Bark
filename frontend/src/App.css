@@ -1,0 +1,51 @@
+/* ─── App layout ────────────────────────────────────────────────────────────── */
+.app-layout {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ─── Main area (topbar + content + input) ──────────────────────────────────── */
+.main-area {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  background: var(--color-bg-tertiary);
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  height: 48px;
+  background: var(--color-bg-tertiary);
+  border-bottom: 1px solid rgba(0,0,0,0.24);
+  flex-shrink: 0;
+}
+
+.channel-name {
+  font-weight: 600;
+  color: var(--color-text-primary);
+  font-size: 1rem;
+}
+
+.settings-btn {
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-size: 1.2rem;
+  padding: 4px 6px;
+  border-radius: 4px;
+  transition: color 0.15s, background 0.15s;
+}
+.settings-btn:hover {
+  color: var(--color-text-primary);
+  background: rgba(255,255,255,0.08);
+}
+
+.content {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}

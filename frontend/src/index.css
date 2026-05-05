@@ -1,0 +1,40 @@
+/* ─── Reset & base ─────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --color-bg-primary:   #1e1f22;
+  --color-bg-secondary: #2b2d31;
+  --color-bg-tertiary:  #313338;
+  --color-bg-input:     #383a40;
+  --color-sidebar-bg:   #2b2d31;
+  --color-accent:       #5865f2;
+  --color-accent-hover: #4752c4;
+  --color-text-primary:   #dbdee1;
+  --color-text-secondary: #949ba4;
+  --color-text-muted:     #80848e;
+  --color-speaking:     #23a55a;
+  --color-error:        #f23f43;
+  --color-system:       #80848e;
+  --scrollbar-thumb:    #1a1b1e;
+  --scrollbar-track:    transparent;
+  font-size: 15px;
+  font-family: "GG Sans", "Noto Sans", Whitney, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+/* Scrollbars */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--scrollbar-track); }
+::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 4px; }
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
