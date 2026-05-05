@@ -1,0 +1,67 @@
+.text-input-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: var(--color-bg-tertiary);
+  border-top: 1px solid rgba(0,0,0,0.24);
+  flex-shrink: 0;
+}
+
+.message-input {
+  flex: 1;
+  background: var(--color-bg-input);
+  border: none;
+  outline: none;
+  color: var(--color-text-primary);
+  font-size: 0.95rem;
+  padding: 8px 12px;
+  border-radius: 8px;
+  line-height: 1.4;
+  font-family: inherit;
+}
+.message-input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.mic-button {
+  background: var(--color-bg-input);
+  color: var(--color-text-secondary);
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background 0.15s, color 0.15s;
+}
+.mic-button:hover {
+  background: rgba(255,255,255,0.1);
+}
+.mic-button.active {
+  background: var(--color-speaking);
+  color: #fff;
+}
+
+.send-button {
+  background: var(--color-accent);
+  color: #fff;
+  border-radius: 6px;
+  width: 36px;
+  height: 36px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background 0.15s, opacity 0.15s;
+}
+.send-button:hover:not(:disabled) {
+  background: var(--color-accent-hover);
+}
+.send-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

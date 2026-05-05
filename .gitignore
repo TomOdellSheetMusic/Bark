@@ -1,0 +1,13 @@
+# Go build artefacts
+CatseMeow
+CatseMeow.exe
+meow_server
+meow_server.exe
+build/
+
+# Frontend — node_modules only; dist is committed as a build placeholder
+frontend/node_modules/
+
+# IDE
+.vscode/
+.idea/
